@@ -53,7 +53,7 @@ Al seleccionar *probar conexión*, StorageGRID valida que el extremo de servicio
 
 Puede utilizar el mensaje *último error* de la página de detalles del punto final para ayudar a determinar qué está causando el error. Es posible que algunos errores requieran que edite el extremo para resolver el problema. Por ejemplo, se puede producir un error CloudMirroring si StorageGRID no puede acceder al bloque de S3 de destino porque no tiene los permisos de acceso correctos o si la clave de acceso ha caducado. El mensaje es «Las credenciales del punto final o el acceso al destino deben actualizarse» y los detalles son «ACCESSDENIED» o «InvalidAccessKeyId».
 
-Si necesita editar el extremo para resolver un error, al seleccionar *probar y guardar cambios* StorageGRID validará el extremo actualizado y confirmará que se puede alcanzar con las credenciales actuales. La conexión con el extremo se valida desde un nodo en cada sitio.
+Si necesitas editar el punto final para resolver un error, al seleccionar *Probar y guardar cambios* StorageGRID valida el punto final actualizado y confirma que puedes acceder a él con las credenciales actuales. La conexión con el punto final se valida desde un nodo de cada sitio. Además, tras guardar el punto final del webhook, StorageGRID envía el siguiente mensaje de prueba para verificar que se puede acceder al punto final: `{"testMessage":"StorageGRID Test Message"}`. Puedes ignorar estos mensajes de prueba.
 
 .Pasos
 . Seleccione el extremo.

@@ -37,3 +37,6 @@ Aparece la página de detalles del extremo.
 
 
 
+
+
+NOTE: Una vez guardado un punto final de webhook, StorageGRID envía el siguiente mensaje de prueba para comprobar que se puede acceder al punto final: `{"testMessage":"StorageGRID Test Message"}`. Puedes ignorar estos mensajes de prueba.

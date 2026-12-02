@@ -449,9 +449,13 @@ La frase de contraseña para descifrar la clave privada del cliente.  Si la clav
 ** Aparece un mensaje de éxito si se puede acceder al extremo con las credenciales especificadas. La conexión con el extremo se valida desde un nodo en cada sitio.
 ** Aparece un mensaje de error si se produce un error en la validación del extremo. Si necesita modificar el punto final para corregir el error, seleccione *Volver a los detalles del punto final* y actualice la información. A continuación, seleccione *probar y crear punto final*.
 +
+[NOTE]
+====
+*** La creación de punto final falla si los servicios de plataforma no están activados para su cuenta de inquilino. Póngase en contacto con el administrador de StorageGRID.
+*** Una vez guardado un punto final de webhook, StorageGRID envía el siguiente mensaje de prueba para comprobar que se puede acceder al punto final: `{"testMessage":"StorageGRID Test Message"}`. Puedes ignorar estos mensajes de prueba.
 
-NOTE: La creación de punto final falla si los servicios de plataforma no están activados para su cuenta de inquilino. Póngase en contacto con el administrador de StorageGRID.
 
+====
 
 
 
