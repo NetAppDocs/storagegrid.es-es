@@ -257,7 +257,7 @@ Alternativamente, puede activar una sola política desde la página *ILM* > *Eti
 --
 .Activar varias políticas
 --
-Para activar varias políticas, debe crear etiquetas de políticas y asignar una política a cada etiqueta.  Puede crear un máximo de 10 etiquetas de política para su cuadrícula.
+Para activar varias políticas, debes crear etiquetas de política y asignar una política a cada etiqueta. Puedes crear un máximo de 40 etiquetas de política para tu grid.
 
 
 TIP: Cuando se utilizan varias etiquetas de políticas, si los inquilinos reasignan con frecuencia etiquetas de políticas a los depósitos, el rendimiento de la red podría verse afectado.  Si tiene inquilinos que no son de confianza, considere usar solo la etiqueta de política predeterminada.

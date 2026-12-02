@@ -63,7 +63,7 @@ Por ejemplo, puede tener tres etiquetas llamadas Gold, Silver y Bronze. Puede as
 
 
 
-NOTE: Puedelink:../ilm/creating-ilm-policy.html#activate-ilm-policy["crear un máximo de 10 etiquetas de política"] para su cuadrícula.
+NOTE: Puedes link:../ilm/creating-ilm-policy.html#activate-ilm-policy["crear un máximo de 40 etiquetas de política"] para tu grid.
 
 Etiqueta de política de ILM predeterminada:: Una etiqueta de política de ILM predeterminada se crea automáticamente al instalar StorageGRID. Cada cuadrícula debe tener una política activa asignada a la etiqueta predeterminada. La política predeterminada se aplica a cualquier bloque S3 sin etiquetar.
 
